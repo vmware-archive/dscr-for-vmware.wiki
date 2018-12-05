@@ -12,4 +12,41 @@
 
 ## Description
 
-The resource is used to configure NTP Server property and the Service Policy of the 'ntpd' Service.
+The resource is used to configure NTP Server property and the Service Policy of the 'ntpd' Service of a ESXi host.
+
+## Examples
+
+### Example 1
+
+Updates the NTP Server array with the desired values and changes the 'ntpd' Service Policy to 'automatic'.
+
+````powershell
+$script:configurationData = @{
+    AllNodes = @(
+        @{
+            NodeName = 'localhost'
+            PSDscAllowPlainTextPassword = $true
+        }
+    )
+}
+
+Configuration VMHostNtpSettings_Config
+{
+    Import-DscResource -ModuleName VMware.vSphereDSC
+
+    Node localhost
+    {
+        $Password = $Password | ConvertTo-SecureString -AsPlainText -Force
+        $Credential = New-Object System.Management.Automation.PSCredential($User, $Password)
+
+        VMHostNtpSettings vmHostNtpSettings 
+        {
+            Name = $Name
+            Server = $Server
+            Credential = $Credential
+            NtpServer = @("0.bg.pool.ntp.org", "1.bg.pool.ntp.org", "2.bg.pool.ntp.org")
+            NtpServicePolicy = "automatic"
+        }
+    }
+}
+````
