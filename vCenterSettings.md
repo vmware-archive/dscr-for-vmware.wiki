@@ -4,3 +4,67 @@
 
 | Parameter | Attribute | DataType | Description | Allowed Values |
 | --- | --- | --- | --- | --- |
+| **Server** | Key | string | Name of the Server we are trying to connect to. The Server can be a vCenter or ESXi. ||
+| **Credential** | Mandatory | PSCredential | Credentials needed for connection to the specified Server. ||
+| **LoggingLevel** | Optional | LoggingLevel | Logging Level Advanced Setting value. |Unset, None, Error, Warning, Info, Verbose, Trivia|
+| **EventMaxAgeEnabled** | Optional | bool | Event Max Age Enabled Advanced Setting value. ||
+| **EventMaxAge** | Optional | int | Event Max Age Advanced Setting value. ||
+| **TaskMaxAgeEnabled** | Optional | bool | Task Max Age Enabled Advanced Setting value. ||
+| **TaskMaxAge** | Optional | int | Task Max Age Advanced Setting value. ||
+
+## Description
+
+The resource is used to Update EventMaxAge Settings, TaskMaxAge Settings and the Logging Level of a vCenter.
+
+## Examples
+
+### Example 1
+
+Updates the EventMaxAge Settings, TaskMaxAge Settings and the Logging Level of the passed vCenter.
+
+````powershell
+param(
+        [Parameter(Mandatory = $true)]
+        [string]
+        $Server,
+
+        [Parameter(Mandatory = $true)]
+        [string]
+        $User,
+
+        [Parameter(Mandatory = $true)]
+        [string]
+        $Password
+)
+
+$script:configurationData = @{
+    AllNodes = @(
+        @{
+            NodeName = 'localhost'
+            PSDscAllowPlainTextPassword = $true
+        }
+    )
+}
+
+Configuration vCenterSettings_Config
+{
+    Import-DscResource -ModuleName VMware.vSphereDSC
+
+    Node localhost
+    {
+        $Password = $Password | ConvertTo-SecureString -AsPlainText -Force
+        $Credential = New-Object System.Management.Automation.PSCredential($User, $Password)
+
+        vCenterSettings vCenterSettings
+        {
+            Server = $Server
+            Credential = $Credential
+            LoggingLevel = 'Warning'
+            EventMaxAgeEnabled = $false
+            EventMaxAge = 40
+            TaskMaxAgeEnabled = $false
+            TaskMaxAge = 40
+        }
+    }
+}
+````
