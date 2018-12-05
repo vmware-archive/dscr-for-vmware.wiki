@@ -18,7 +18,7 @@ The resource is used to configure NTP Server property and the Service Policy of 
 
 ### Example 1
 
-Updates the NTP Server array with the desired values and changes the 'ntpd' Service Policy to 'automatic'.
+Updates the NTP Server array with the desired values and changes the 'ntpd' Service Policy to 'automatic' of the passed ESXi host.
 
 ````powershell
 param(
