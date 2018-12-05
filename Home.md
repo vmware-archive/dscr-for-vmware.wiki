@@ -7,3 +7,8 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 ## Included resources
 
 - [VMHostNtpSettings](VMHostNtpSettings)
+- [VMHostDnsSettings](VMHostDnsSettings)
+- [VMHostSatpClaimRule](VMHostSatpClaimRule)
+- [VMHostTpsSettings](VMHostTpsSettings)
+- [vCenterStatistics](vCenterStatistics)
+- [vCenterSettings](vCenterSettings)
