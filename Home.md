@@ -1,1 +1,5 @@
-Welcome to the Desired State Configuration Resources for VMware wiki!
+# Welcome to the Desired State Configuration Resources for VMware wiki!
+
+Here you will find all the information you need to make use of the VMware.vSphere DSC resources, including details of the resources that are available, current capabilities and known issues, and information to help plan a DSC based implementation of VMware.vSphere.
+
+Please leave comments, feature requests, and bug reports in the [issues section](../issues) for this module.
