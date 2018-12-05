@@ -21,6 +21,24 @@ The resource is used to configure NTP Server property and the Service Policy of 
 Updates the NTP Server array with the desired values and changes the 'ntpd' Service Policy to 'automatic'.
 
 ````powershell
+param(
+        [Parameter(Mandatory = $true)]
+        [string]
+        $Name,
+
+        [Parameter(Mandatory = $true)]
+        [string]
+        $Server,
+
+        [Parameter(Mandatory = $true)]
+        [string]
+        $User,
+
+        [Parameter(Mandatory = $true)]
+        [string]
+        $Password
+)
+
 $script:configurationData = @{
     AllNodes = @(
         @{
