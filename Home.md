@@ -9,6 +9,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostDnsSettings](VMHostDnsSettings)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
+- [VMHostSettings](VMHostSettings)
 - [VMHostTpsSettings](VMHostTpsSettings)
 - [vCenterStatistics](vCenterStatistics)
 - [vCenterSettings](vCenterSettings)
