@@ -46,12 +46,10 @@ $script:configurationData = @{
     )
 }
 
-Configuration vCenterStatistics_Config
-{
+Configuration vCenterStatistics_Config {
     Import-DscResource -ModuleName VMware.vSphereDSC
 
-    Node localhost
-    {
+    Node localhost {
         $Password = $Password | ConvertTo-SecureString -AsPlainText -Force
         $Credential = New-Object System.Management.Automation.PSCredential($User, $Password)
 
