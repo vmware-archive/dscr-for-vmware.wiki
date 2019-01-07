@@ -50,16 +50,14 @@ $script:configurationData = @{
     )
 }
 
-Configuration VMHostTpsSettings_Config
-{
+Configuration VMHostTpsSettings_Config {
     Import-DscResource -ModuleName VMware.vSphereDSC
 
-    Node localhost
-    {
+    Node localhost {
         $Password = $Password | ConvertTo-SecureString -AsPlainText -Force
         $Credential = New-Object System.Management.Automation.PSCredential($User, $Password)
 
-        VMHostTpsSettings vmHostTpsSettings 
+        VMHostTpsSettings vmHostTpsSettings
         {
             Name = $Name
             Server = $Server
