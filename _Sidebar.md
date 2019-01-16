@@ -1,6 +1,7 @@
 # VMware.vSphereDSC Module
 
 - [Home](Home)
+- [PowerCLISettings](PowerCLISettings)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostDnsSettings](VMHostDnsSettings)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
