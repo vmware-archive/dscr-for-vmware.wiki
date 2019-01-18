@@ -1,7 +1,7 @@
 # VMware.vSphereDSC Module
 
 - [Home](Home)
-- [Tips & Tricks](Tips & Tricks)
+- [Tips & Tricks](Tips-&-Tricks)
 - [PowerCLISettings](PowerCLISettings)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostDnsSettings](VMHostDnsSettings)
