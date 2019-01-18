@@ -16,3 +16,6 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostTpsSettings](VMHostTpsSettings)
 - [vCenterStatistics](vCenterStatistics)
 - [vCenterSettings](vCenterSettings)
+
+## Tips & Tricks
+Please visit the [Tips & Tricks](Tips-&-Tricks) page for more details.
