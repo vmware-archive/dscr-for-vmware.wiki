@@ -15,6 +15,10 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostSettings](VMHostSettings)
 - [VMHostSyslog](VMHostSyslog)
 - [VMHostTpsSettings](VMHostTpsSettings)
+- [VMHostVss](VMHostVss)
+- [VMHostVssSecurity](VMHostVssSecurity)
+- [VMHostVssShaping](VMHostVssShaping)
+- [VMHostVssTeaming](VMHostVssTeaming)
 - [vCenterSettings](vCenterSettings)
 - [vCenterStatistics](vCenterStatistics)
 
