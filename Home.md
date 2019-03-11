@@ -15,8 +15,8 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostSettings](VMHostSettings)
 - [VMHostSyslog](VMHostSyslog)
 - [VMHostTpsSettings](VMHostTpsSettings)
-- [vCenterStatistics](vCenterStatistics)
 - [vCenterSettings](vCenterSettings)
+- [vCenterStatistics](vCenterStatistics)
 
 ## Tips & Tricks
 Please visit the [Tips & Tricks](Tips-&-Tricks) page for more details.
