@@ -11,5 +11,5 @@
 - [VMHostSettings](VMHostSettings)
 - [VMHostSyslog](VMHostSyslog)
 - [VMHostTpsSettings](VMHostTpsSettings)
-- [vCenterStatistics](vCenterStatistics)
 - [vCenterSettings](vCenterSettings)
+- [vCenterStatistics](vCenterStatistics)
