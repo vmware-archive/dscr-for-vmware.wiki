@@ -8,8 +8,8 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 
 - [HACluster](HACluster)
 - [PowerCLISettings](PowerCLISettings)
-- [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostDnsSettings](VMHostDnsSettings)
+- [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
 - [VMHostService](VMHostService)
 - [VMHostSettings](VMHostSettings)
