@@ -6,6 +6,8 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 
 ## Included resources
 
+- [Cluster](Cluster)
+- [DrsCluster](DrsCluster)
 - [HACluster](HACluster)
 - [PowerCLISettings](PowerCLISettings)
 - [VMHostDnsSettings](VMHostDnsSettings)
