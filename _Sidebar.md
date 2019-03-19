@@ -2,6 +2,8 @@
 
 - [Home](Home)
 - [Tips & Tricks](Tips-&-Tricks)
+- [Cluster](Cluster)
+- [DrsCluster](DrsCluster)
 - [HACluster](HACluster)
 - [PowerCLISettings](PowerCLISettings)
 - [VMHostDnsSettings](VMHostDnsSettings)
