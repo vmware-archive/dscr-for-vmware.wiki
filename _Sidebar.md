@@ -6,6 +6,7 @@
 - [DrsCluster](DrsCluster)
 - [HACluster](HACluster)
 - [PowerCLISettings](PowerCLISettings)
+- [VMHostAccount](VMHostAccount)
 - [VMHostDnsSettings](VMHostDnsSettings)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
