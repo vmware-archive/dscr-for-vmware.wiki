@@ -10,6 +10,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [DrsCluster](DrsCluster)
 - [HACluster](HACluster)
 - [PowerCLISettings](PowerCLISettings)
+- [VMHostAccount](VMHostAccount)
 - [VMHostDnsSettings](VMHostDnsSettings)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
