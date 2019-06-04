@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Tips & Tricks](Tips-&-Tricks)
 - [Cluster](Cluster)
+- [Datacenter](Datacenter)
 - [DrsCluster](DrsCluster)
 - [Folder](Folder)
 - [HACluster](HACluster)
