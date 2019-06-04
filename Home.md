@@ -8,6 +8,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 
 - [Cluster](Cluster)
 - [DrsCluster](DrsCluster)
+- [Folder](Folder)
 - [HACluster](HACluster)
 - [PowerCLISettings](PowerCLISettings)
 - [VMHostAccount](VMHostAccount)
