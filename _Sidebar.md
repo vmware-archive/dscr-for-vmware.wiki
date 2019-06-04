@@ -4,6 +4,7 @@
 - [Tips & Tricks](Tips-&-Tricks)
 - [Cluster](Cluster)
 - [DrsCluster](DrsCluster)
+- [Folder](Folder)
 - [HACluster](HACluster)
 - [PowerCLISettings](PowerCLISettings)
 - [VMHostAccount](VMHostAccount)
