@@ -7,6 +7,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 ## Included resources
 
 - [Cluster](Cluster)
+- [Datacenter](Datacenter)
 - [DrsCluster](DrsCluster)
 - [Folder](Folder)
 - [HACluster](HACluster)
