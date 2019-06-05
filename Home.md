@@ -8,6 +8,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 
 - [Cluster](Cluster)
 - [Datacenter](Datacenter)
+- [DatacenterFolder](DatacenterFolder)
 - [DrsCluster](DrsCluster)
 - [Folder](Folder)
 - [HACluster](HACluster)
