@@ -4,6 +4,7 @@
 - [Tips & Tricks](Tips-&-Tricks)
 - [Cluster](Cluster)
 - [Datacenter](Datacenter)
+- [DatacenterFolder](DatacenterFolder)
 - [DrsCluster](DrsCluster)
 - [Folder](Folder)
 - [HACluster](HACluster)
