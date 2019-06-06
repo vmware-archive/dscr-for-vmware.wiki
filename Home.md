@@ -22,6 +22,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostSyslog](VMHostSyslog)
 - [VMHostTpsSettings](VMHostTpsSettings)
 - [VMHostVss](VMHostVss)
+- [VMHostVssBridge](VMHostVssBridge)
 - [VMHostVssSecurity](VMHostVssSecurity)
 - [VMHostVssShaping](VMHostVssShaping)
 - [VMHostVssTeaming](VMHostVssTeaming)
