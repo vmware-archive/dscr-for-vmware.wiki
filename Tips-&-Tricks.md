@@ -230,7 +230,7 @@ Integration Tests for **VMware.vSphereDSC Resources** should follow the followin
  Describe "$($script:dscResourceName)_Integration" {
      # Define separate Context for every Usecase(You also need separate Configuration for every Usecase).
      Context "When using configuration <Configuration Name>" {
-         BeforeEach {
+         BeforeAll {
             # Arrange
             $startDscConfigurationParameters = @{
                 Path = '<Path to the mof file for the current Usecase>'
