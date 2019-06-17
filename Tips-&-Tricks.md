@@ -84,77 +84,118 @@ Unit Tests for **VMware.vSphereDSC Resources** should follow the following templ
 ```powershell
  using module VMware.vSphereDSC
 
- $script:modulePath = $env:PSModulePath
- $script:unitTestsFolder = Join-Path (Join-Path (Get-Module VMware.vSphereDSC -ListAvailable).ModuleBase 'Tests') 'Unit'
- $script:mockModuleLocation = "$script:unitTestsFolder\TestHelpers"
-
  $script:moduleName = 'VMware.vSphereDSC'
- $script:resourceName = '<Name of the resource>'
 
- function BeforeAllTests {
-     $env:PSModulePath = $script:mockModuleLocation
-     $vimAutomationModule = Get-Module -Name VMware.VimAutomation.Core
-     if ($null -ne $vimAutomationModule -and $vimAutomationModule.Path -NotMatch 'TestHelpers') {
-         throw 'The Original VMware.VimAutomation.Core Module is loaded in the current session. If you want to run the unit tests please open a new PowerShell session.'
-     }
+ InModuleScope -ModuleName $script:moduleName {
+     try {
+         $unitTestsFolder = Join-Path (Join-Path (Get-Module VMware.vSphereDSC -ListAvailable).ModuleBase 'Tests') 'Unit'
+         $modulePath = $env:PSModulePath
+         $resourceName = 'MyResource'
 
-     Import-Module -Name VMware.VimAutomation.Core
- }
+         . "$unitTestsFolder\TestHelpers\TestUtils.ps1"
 
- function AfterAllTests {
-     Remove-Module -Name VMware.VimAutomation.Core
-     $env:PSModulePath = $script:modulePath
- }
+         # Calls the function to Import the mocked VMware.VimAutomation.Core module before all tests.
+         Invoke-TestSetup
 
- # Calls the function to Import the mocked VMware.VimAutomation.Core module before all tests.
- BeforeAllTests
+         . "$unitTestsFolder\TestHelpers\Mocks\MockData.ps1"
+         . "$unitTestsFolder\TestHelpers\Mocks\MyResourceMocks.ps1"
 
- Describe '<Name of the resource>\Set' -Tag 'Set' {
-     # Define separate context for every usecase your resource covers.
-     Context '<Usecase description>' {
-         BeforeAll {
-             # Here you should mock all cmdlets and function you are going to use in the Set method.
+         Describe 'MyResource\Set' -Tag 'Set' {
+             # Define separate context for every usecase your resource covers.
+             Context '<Usecase description>' {
+                 BeforeAll {
+                     # Here you should mock all cmdlets and function you are going to use in the Set method.
+                     # Arrange
+                     $resourceProperties = New-MocksForCurrentUsecase
+                     $resource = New-Object -TypeName $resourceName -Property $resourceProperties
+                 }
+
+                 It 'Should call all defined mocks' {
+                    # Act
+                    $resource.Set()
+
+                    # Assert
+                    Assert-VerifiableMock
+                 }
+
+                 # Here the mock is the executed operation (cmdlet or PowerShell function) in the Set() method (New, Remove, Update, etc)
+                 It 'Should call the mock once' {
+                    # Act
+                    $resource.Set()
+
+                    # Assert
+                    $assertMockCalledParams = @{
+                        CommandName = '<Operation Name>'
+                        ParameterFilter = {<All parameters comparison>}
+                        Exactly = $true
+                        Times = 1
+                        Scope = 'It'
+                    }
+
+                    Assert-MockCalled @assertMockCalledParams
+                 }
+             }
+         }
+         
+         Describe 'MyResource\Test' -Tag 'Test' {
+             # Define separate context for every usecase your resource covers.
+             Context '<Usecase description>' {
+                 BeforeAll {
+                     # Here you should mock all cmdlets and function you are going to use in the Test method.
+                     # Arrange
+                     $resourceProperties = New-MocksForCurrentUsecase
+                     $resource = New-Object -TypeName $resourceName -Property $resourceProperties
+                 }
+
+                 It 'Should call all defined mocks' {
+                    # Act
+                    $resource.Test()
+
+                    # Assert
+                    Assert-VerifiableMock
+                 }
+
+                 # Depending on the use case the result should be either true or false.
+                 It 'Should return $true/$false when ...' {
+                    # Act
+                    $result = $resource.Test()
+
+                    # Assert
+                    $result | Should -Be $false
+                 }
+             }
          }
 
-         $resource = New-Object -TypeName $script:resourceName -Property $script:resourceProperties
+         Describe 'MyResource\Get' -Tag 'Get' {
+             # Define separate context for every usecase your resource covers.
+             Context '<Usecase description>' {
+                 BeforeAll {
+                     # Here you should mock all cmdlets and function you are going to use in the Get method.
+                     # Arrange
+                     $resourceProperties = New-MocksForCurrentUsecase
+                     $resource = New-Object -TypeName $resourceName -Property $resourceProperties
+                 }
 
-         # Define separate tests for all mocked cmdlets and function to check if they were called with the right parameters the right number of times.
-         It '<Description of the test>'
-     }
- }
+                 It 'Should call all defined mocks' {
+                    # Act
+                    $resource.Get()
 
- Describe '<Name of the resource>\Test' -Tag 'Test' {
-     # Define separate context for every usecase your resource covers.
-     Context '<Usecase description>' {
-         BeforeAll {
-             # Here you should mock all cmdlets and function you are going to use in the Test method.
+                    # Assert
+                    Assert-VerifiableMock
+                 }
+
+                 It 'Should retrieve the correct settings from the Resource properties' {
+                    # Act
+                    $result = $resource.Get()
+
+                    # Assert
+                    # For each property of the result verify that it is the correct value.
+                    $resuly.Name | Should -Be '<expected Name>'
+                }
+             }
          }
-
-         $resource = New-Object -TypeName $script:resourceName -Property $script:resourceProperties
-
-         # Define separate tests for all mocked cmdlets and function to check if they were called with the right parameters the right number of times.
-         # Define separate tests to check if the result from the Test() method is the correct one.
-         It '<Description of the test>'
      }
- }
-
- Describe '<Name of the resource>\Get' -Tag 'Get' {
-     # Define separate context for every usecase your resource covers.
-     Context '<Usecase description>' {
-         BeforeAll {
-             # Here you should mock all cmdlets and function you are going to use in the Get method.
-         }
-
-         $resource = New-Object -TypeName $script:resourceName -Property $script:resourceProperties
-
-         # Define separate tests for all mocked cmdlets and function to check if they were called with the right parameters the right number of times.
-         # Define separate tests to check if the result from the Get() method is the correct one(The returned object properties values are the expected ones).
-         It '<Description of the test>'
-     }
- }
-
- # Calls the function to Remove the mocked VMware.VimAutomation.Core module after all tests.
- AfterAllTests
+  }
 ```
 
 ## Writing Integration Tests for VMware DSC Resources
