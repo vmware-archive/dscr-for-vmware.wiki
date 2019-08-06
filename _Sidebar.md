@@ -10,6 +10,7 @@
 - [HACluster](HACluster)
 - [PowerCLISettings](PowerCLISettings)
 - [VMHostAccount](VMHostAccount)
+- [VMHostAdvancedSettings](VMHostAdvancedSettings)
 - [VMHostDnsSettings](VMHostDnsSettings)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
