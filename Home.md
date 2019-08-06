@@ -14,6 +14,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [HACluster](HACluster)
 - [PowerCLISettings](PowerCLISettings)
 - [VMHostAccount](VMHostAccount)
+- [VMHostAdvancedSettings](VMHostAdvancedSettings)
 - [VMHostDnsSettings](VMHostDnsSettings)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
