@@ -15,6 +15,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [PowerCLISettings](PowerCLISettings)
 - [VMHostAccount](VMHostAccount)
 - [VMHostAdvancedSettings](VMHostAdvancedSettings)
+- [VMHostAgentVM](VMHostAgentVM)
 - [VMHostDnsSettings](VMHostDnsSettings)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
