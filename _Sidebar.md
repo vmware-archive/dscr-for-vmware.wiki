@@ -11,6 +11,7 @@
 - [PowerCLISettings](PowerCLISettings)
 - [VMHostAccount](VMHostAccount)
 - [VMHostAdvancedSettings](VMHostAdvancedSettings)
+- [VMHostAgentVM](VMHostAgentVM)
 - [VMHostDnsSettings](VMHostDnsSettings)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
