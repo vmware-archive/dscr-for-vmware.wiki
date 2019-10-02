@@ -29,6 +29,7 @@
 - [VMHostVssBridge](VMHostVssBridge)
 - [VMHostVssPortGroup](VMHostVssPortGroup)
 - [VMHostVssPortGroupSecurity](VMHostVssPortGroupSecurity)
+- [VMHostVssPortGroupTeaming](VMHostVssPortGroupTeaming)
 - [VMHostVssSecurity](VMHostVssSecurity)
 - [VMHostVssShaping](VMHostVssShaping)
 - [VMHostVssTeaming](VMHostVssTeaming)
