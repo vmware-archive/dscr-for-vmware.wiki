@@ -19,6 +19,7 @@
 - [VMHostGraphicsDevice](VMHostGraphicsDevice)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostPciPassthrough](VMHostPciPassthrough)
+- [VMHostPhysicalNic](VMHostPhysicalNic)
 - [VMHostPowerPolicy](VMHostPowerPolicy)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
 - [VMHostService](VMHostService)
