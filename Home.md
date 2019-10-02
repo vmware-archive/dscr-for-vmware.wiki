@@ -33,6 +33,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostVssBridge](VMHostVssBridge)
 - [VMHostVssPortGroup](VMHostVssPortGroup)
 - [VMHostVssPortGroupSecurity](VMHostVssPortGroupSecurity)
+- [VMHostVssPortGroupShaping](VMHostVssPortGroupShaping)
 - [VMHostVssPortGroupTeaming](VMHostVssPortGroupTeaming)
 - [VMHostVssSecurity](VMHostVssSecurity)
 - [VMHostVssShaping](VMHostVssShaping)
