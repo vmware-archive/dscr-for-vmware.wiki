@@ -30,6 +30,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostTpsSettings](VMHostTpsSettings)
 - [VMHostVss](VMHostVss)
 - [VMHostVssBridge](VMHostVssBridge)
+- [VMHostVssPortGroup](VMHostVssPortGroup)
 - [VMHostVssSecurity](VMHostVssSecurity)
 - [VMHostVssShaping](VMHostVssShaping)
 - [VMHostVssTeaming](VMHostVssTeaming)
