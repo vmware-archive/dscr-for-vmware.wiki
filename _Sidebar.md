@@ -26,6 +26,7 @@
 - [VMHostTpsSettings](VMHostTpsSettings)
 - [VMHostVss](VMHostVss)
 - [VMHostVssBridge](VMHostVssBridge)
+- [VMHostVssPortGroup](VMHostVssPortGroup)
 - [VMHostVssSecurity](VMHostVssSecurity)
 - [VMHostVssShaping](VMHostVssShaping)
 - [VMHostVssTeaming](VMHostVssTeaming)
