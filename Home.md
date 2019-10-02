@@ -23,6 +23,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostGraphicsDevice](VMHostGraphicsDevice)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostPciPassthrough](VMHostPciPassthrough)
+- [VMHostPhysicalNic](VMHostPhysicalNic)
 - [VMHostPowerPolicy](VMHostPowerPolicy)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
 - [VMHostService](VMHostService)
