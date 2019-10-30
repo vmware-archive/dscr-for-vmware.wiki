@@ -11,6 +11,7 @@
 - [PowerCLISettings](PowerCLISettings)
 - [VDPortGroup](VDPortGroup)
 - [VDSwitch](VDSwitch)
+- [VDSwitchVMHost](VDSwitchVMHost)
 - [VMHostAccount](VMHostAccount)
 - [VMHostAdvancedSettings](VMHostAdvancedSettings)
 - [VMHostAgentVM](VMHostAgentVM)
