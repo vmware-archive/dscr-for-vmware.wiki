@@ -15,6 +15,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [PowerCLISettings](PowerCLISettings)
 - [VDPortGroup](VDPortGroup)
 - [VDSwitch](VDSwitch)
+- [VDSwitchVMHost](VDSwitchVMHost)
 - [VMHostAccount](VMHostAccount)
 - [VMHostAdvancedSettings](VMHostAdvancedSettings)
 - [VMHostAgentVM](VMHostAgentVM)
