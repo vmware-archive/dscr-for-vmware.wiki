@@ -9,6 +9,7 @@
 - [Folder](Folder)
 - [HACluster](HACluster)
 - [PowerCLISettings](PowerCLISettings)
+- [VDPortGroup](VDPortGroup)
 - [VDSwitch](VDSwitch)
 - [VMHostAccount](VMHostAccount)
 - [VMHostAdvancedSettings](VMHostAdvancedSettings)
