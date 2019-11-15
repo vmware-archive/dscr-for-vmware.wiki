@@ -142,4 +142,3 @@ Configuration VDSwitchVMHost_WhenRemovingVMHostsFromDistributedSwitch_Config {
     }
 }
 ```
-
