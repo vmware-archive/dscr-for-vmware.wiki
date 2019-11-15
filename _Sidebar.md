@@ -28,6 +28,7 @@
 - [VMHostSettings](VMHostSettings)
 - [VMHostSyslog](VMHostSyslog)
 - [VMHostTpsSettings](VMHostTpsSettings)
+- [VMHostVDSwitchMigration](VMHostVDSwitchMigration)
 - [VMHostVss](VMHostVss)
 - [VMHostVssBridge](VMHostVssBridge)
 - [VMHostVssNic](VMHostVssNic)
