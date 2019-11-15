@@ -13,6 +13,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [Folder](Folder)
 - [HACluster](HACluster)
 - [PowerCLISettings](PowerCLISettings)
+- [StandardPortGroup](StandardPortGroup)
 - [VDPortGroup](VDPortGroup)
 - [VDSwitch](VDSwitch)
 - [VDSwitchVMHost](VDSwitchVMHost)
