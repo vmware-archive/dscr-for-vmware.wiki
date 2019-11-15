@@ -37,6 +37,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostVDSwitchMigration](VMHostVDSwitchMigration)
 - [VMHostVss](VMHostVss)
 - [VMHostVssBridge](VMHostVssBridge)
+- [VMHostVssMigration](VMHostVssMigration)
 - [VMHostVssNic](VMHostVssNic)
 - [VMHostVssPortGroup](VMHostVssPortGroup)
 - [VMHostVssPortGroupSecurity](VMHostVssPortGroupSecurity)
