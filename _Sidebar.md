@@ -16,6 +16,7 @@
 - [VMHostAccount](VMHostAccount)
 - [VMHostAdvancedSettings](VMHostAdvancedSettings)
 - [VMHostAgentVM](VMHostAgentVM)
+- [VMHostAuthentication](VMHostAuthentication)
 - [VMHostCache](VMHostCache)
 - [VMHostDnsSettings](VMHostDnsSettings)
 - [VMHostGraphics](VMHostGraphics)
