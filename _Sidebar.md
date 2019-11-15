@@ -33,6 +33,7 @@
 - [VMHostVDSwitchMigration](VMHostVDSwitchMigration)
 - [VMHostVss](VMHostVss)
 - [VMHostVssBridge](VMHostVssBridge)
+- [VMHostVssMigration](VMHostVssMigration)
 - [VMHostVssNic](VMHostVssNic)
 - [VMHostVssPortGroup](VMHostVssPortGroup)
 - [VMHostVssPortGroupSecurity](VMHostVssPortGroupSecurity)
