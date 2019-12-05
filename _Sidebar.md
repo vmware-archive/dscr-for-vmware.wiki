@@ -25,6 +25,7 @@
 - [VMHostPciPassthrough](VMHostPciPassthrough)
 - [VMHostPhysicalNic](VMHostPhysicalNic)
 - [VMHostPowerPolicy](VMHostPowerPolicy)
+- [VMHostRole](VMHostRole)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
 - [VMHostService](VMHostService)
 - [VMHostSettings](VMHostSettings)
