@@ -8,6 +8,7 @@
 - [DrsCluster](DrsCluster)
 - [Folder](Folder)
 - [HACluster](HACluster)
+- [NfsDatastore](NfsDatastore)
 - [PowerCLISettings](PowerCLISettings)
 - [StandardPortGroup](StandardPortGroup)
 - [VDPortGroup](VDPortGroup)
