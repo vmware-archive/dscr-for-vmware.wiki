@@ -29,6 +29,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostPciPassthrough](VMHostPciPassthrough)
 - [VMHostPhysicalNic](VMHostPhysicalNic)
 - [VMHostPowerPolicy](VMHostPowerPolicy)
+- [VMHostRole](VMHostRole)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
 - [VMHostService](VMHostService)
 - [VMHostSettings](VMHostSettings)
