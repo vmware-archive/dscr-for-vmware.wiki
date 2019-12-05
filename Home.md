@@ -12,6 +12,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [DrsCluster](DrsCluster)
 - [Folder](Folder)
 - [HACluster](HACluster)
+- [NfsDatastore](NfsDatastore)
 - [PowerCLISettings](PowerCLISettings)
 - [StandardPortGroup](StandardPortGroup)
 - [VDPortGroup](VDPortGroup)
