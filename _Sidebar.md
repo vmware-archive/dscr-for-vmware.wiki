@@ -23,6 +23,7 @@
 - [VMHostGraphicsDevice](VMHostGraphicsDevice)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostPciPassthrough](VMHostPciPassthrough)
+- [VMHostPermission](VMHostPermission)
 - [VMHostPhysicalNic](VMHostPhysicalNic)
 - [VMHostPowerPolicy](VMHostPowerPolicy)
 - [VMHostRole](VMHostRole)
