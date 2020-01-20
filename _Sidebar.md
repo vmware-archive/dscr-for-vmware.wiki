@@ -9,6 +9,7 @@
 - [Folder](Folder)
 - [HACluster](HACluster)
 - [NfsDatastore](NfsDatastore)
+- [NfsUser](NfsUser)
 - [PowerCLISettings](PowerCLISettings)
 - [StandardPortGroup](StandardPortGroup)
 - [VDPortGroup](VDPortGroup)
