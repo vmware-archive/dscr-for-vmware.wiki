@@ -49,3 +49,4 @@
 - [VmfsDatastore](VmfsDatastore)
 - [vCenterSettings](vCenterSettings)
 - [vCenterStatistics](vCenterStatistics)
+- [vCenterVMHost](vCenterVMHost)
