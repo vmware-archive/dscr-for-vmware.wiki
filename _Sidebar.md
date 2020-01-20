@@ -20,6 +20,7 @@
 - [VMHostAgentVM](VMHostAgentVM)
 - [VMHostAuthentication](VMHostAuthentication)
 - [VMHostCache](VMHostCache)
+- [VMHostConfiguration](VMHostConfiguration)
 - [VMHostDnsSettings](VMHostDnsSettings)
 - [VMHostGraphics](VMHostGraphics)
 - [VMHostGraphicsDevice](VMHostGraphicsDevice)
