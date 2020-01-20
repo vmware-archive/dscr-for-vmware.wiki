@@ -13,6 +13,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [Folder](Folder)
 - [HACluster](HACluster)
 - [NfsDatastore](NfsDatastore)
+- [NfsUser](NfsUser)
 - [PowerCLISettings](PowerCLISettings)
 - [StandardPortGroup](StandardPortGroup)
 - [VDPortGroup](VDPortGroup)
