@@ -44,6 +44,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostVMKernelActiveDumpFile](VMHostVMKernelActiveDumpFile)
 - [VMHostVMKernelActiveDumpPartition](VMHostVMKernelActiveDumpPartition)
 - [VMHostVMKernelDumpFile](VMHostVMKernelDumpFile)
+- [VMHostVMKernelModule](VMHostVMKernelModule)
 - [VMHostVss](VMHostVss)
 - [VMHostVssBridge](VMHostVssBridge)
 - [VMHostVssMigration](VMHostVssMigration)
