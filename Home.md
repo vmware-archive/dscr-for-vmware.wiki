@@ -42,6 +42,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostTpsSettings](VMHostTpsSettings)
 - [VMHostVDSwitchMigration](VMHostVDSwitchMigration)
 - [VMHostVMKernelActiveDumpPartition](VMHostVMKernelActiveDumpPartition)
+- [VMHostVMKernelDumpFile](VMHostVMKernelDumpFile)
 - [VMHostVss](VMHostVss)
 - [VMHostVssBridge](VMHostVssBridge)
 - [VMHostVssMigration](VMHostVssMigration)
