@@ -31,6 +31,7 @@
 - [VMHostPhysicalNic](VMHostPhysicalNic)
 - [VMHostPowerPolicy](VMHostPowerPolicy)
 - [VMHostRole](VMHostRole)
+- [VMHostSNMPAgent](VMHostSNMPAgent)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
 - [VMHostService](VMHostService)
 - [VMHostSettings](VMHostSettings)
