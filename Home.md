@@ -29,6 +29,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostDnsSettings](VMHostDnsSettings)
 - [VMHostGraphics](VMHostGraphics)
 - [VMHostGraphicsDevice](VMHostGraphicsDevice)
+- [VMHostIPRoute](VMHostIPRoute)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostPciPassthrough](VMHostPciPassthrough)
 - [VMHostPermission](VMHostPermission)
