@@ -35,6 +35,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostPhysicalNic](VMHostPhysicalNic)
 - [VMHostPowerPolicy](VMHostPowerPolicy)
 - [VMHostRole](VMHostRole)
+- [VMHostSNMPAgent](VMHostSNMPAgent)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
 - [VMHostService](VMHostService)
 - [VMHostSettings](VMHostSettings)
