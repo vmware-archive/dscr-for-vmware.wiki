@@ -12,6 +12,7 @@
 - [NfsUser](NfsUser)
 - [PowerCLISettings](PowerCLISettings)
 - [StandardPortGroup](StandardPortGroup)
+- [StandardSwitch](StandardSwitch)
 - [VDPortGroup](VDPortGroup)
 - [VDSwitch](VDSwitch)
 - [VDSwitchVMHost](VDSwitchVMHost)
