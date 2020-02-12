@@ -21,6 +21,7 @@
 - [VMHostAuthentication](VMHostAuthentication)
 - [VMHostCache](VMHostCache)
 - [VMHostConfiguration](VMHostConfiguration)
+- [VMHostDCUIKeyboard](VMHostDCUIKeyboard)
 - [VMHostDnsSettings](VMHostDnsSettings)
 - [VMHostGraphics](VMHostGraphics)
 - [VMHostGraphicsDevice](VMHostGraphicsDevice)
