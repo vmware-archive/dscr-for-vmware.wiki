@@ -30,6 +30,7 @@
 - [VMHostGraphicsDevice](VMHostGraphicsDevice)
 - [VMHostIPRoute](VMHostIPRoute)
 - [VMHostIScsiHba](VMHostIScsiHba)
+- [VMHostIScsiHbaTarget](VMHostIScsiHbaTarget)
 - [VMHostNetworkCoreDump](VMHostNetworkCoreDump)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostPciPassthrough](VMHostPciPassthrough)
