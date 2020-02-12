@@ -25,6 +25,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostAuthentication](VMHostAuthentication)
 - [VMHostCache](VMHostCache)
 - [VMHostConfiguration](VMHostConfiguration)
+- [VMHostDCUIKeyboard](VMHostDCUIKeyboard)
 - [VMHostDnsSettings](VMHostDnsSettings)
 - [VMHostGraphics](VMHostGraphics)
 - [VMHostGraphicsDevice](VMHostGraphicsDevice)
