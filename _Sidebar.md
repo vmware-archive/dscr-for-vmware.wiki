@@ -40,6 +40,7 @@
 - [VMHostVMKernelActiveDumpFile](VMHostVMKernelActiveDumpFile)
 - [VMHostVMKernelActiveDumpPartition](VMHostVMKernelActiveDumpPartition)
 - [VMHostVMKernelDumpFile](VMHostVMKernelDumpFile)
+- [VMHostVMKernelModule](VMHostVMKernelModule)
 - [VMHostVss](VMHostVss)
 - [VMHostVssBridge](VMHostVssBridge)
 - [VMHostVssMigration](VMHostVssMigration)
