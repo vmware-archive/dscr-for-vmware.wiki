@@ -33,6 +33,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostGraphics](VMHostGraphics)
 - [VMHostGraphicsDevice](VMHostGraphicsDevice)
 - [VMHostIPRoute](VMHostIPRoute)
+- [VMHostIScsiHba](VMHostIScsiHba)
 - [VMHostNetworkCoreDump](VMHostNetworkCoreDump)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostPciPassthrough](VMHostPciPassthrough)
