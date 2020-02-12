@@ -16,6 +16,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [NfsUser](NfsUser)
 - [PowerCLISettings](PowerCLISettings)
 - [StandardPortGroup](StandardPortGroup)
+- [StandardSwitch](StandardSwitch)
 - [VDPortGroup](VDPortGroup)
 - [VDSwitch](VDSwitch)
 - [VDSwitchVMHost](VDSwitchVMHost)
