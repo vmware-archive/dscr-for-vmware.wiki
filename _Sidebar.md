@@ -15,6 +15,7 @@
 - [VDPortGroup](VDPortGroup)
 - [VDSwitch](VDSwitch)
 - [VDSwitchVMHost](VDSwitchVMHost)
+- [VMHostAcceptanceLevel](VMHostAcceptanceLevel)
 - [VMHostAccount](VMHostAccount)
 - [VMHostAdvancedSettings](VMHostAdvancedSettings)
 - [VMHostAgentVM](VMHostAgentVM)
