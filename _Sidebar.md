@@ -37,6 +37,7 @@
 - [VMHostSyslog](VMHostSyslog)
 - [VMHostTpsSettings](VMHostTpsSettings)
 - [VMHostVDSwitchMigration](VMHostVDSwitchMigration)
+- [VMHostVMKernelActiveDumpPartition](VMHostVMKernelActiveDumpPartition)
 - [VMHostVss](VMHostVss)
 - [VMHostVssBridge](VMHostVssBridge)
 - [VMHostVssMigration](VMHostVssMigration)
