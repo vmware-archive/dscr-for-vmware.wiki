@@ -36,6 +36,7 @@
 - [VMHostRole](VMHostRole)
 - [VMHostSNMPAgent](VMHostSNMPAgent)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
+- [VMHostScsiLunPath](VMHostScsiLunPath)
 - [VMHostService](VMHostService)
 - [VMHostSettings](VMHostSettings)
 - [VMHostSharedSwapSpace](VMHostSharedSwapSpace)
