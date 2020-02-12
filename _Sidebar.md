@@ -24,6 +24,7 @@
 - [VMHostConfiguration](VMHostConfiguration)
 - [VMHostDCUIKeyboard](VMHostDCUIKeyboard)
 - [VMHostDnsSettings](VMHostDnsSettings)
+- [VMHostFirewallRuleset](VMHostFirewallRuleset)
 - [VMHostGraphics](VMHostGraphics)
 - [VMHostGraphicsDevice](VMHostGraphicsDevice)
 - [VMHostIPRoute](VMHostIPRoute)
