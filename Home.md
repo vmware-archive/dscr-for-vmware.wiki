@@ -39,6 +39,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
 - [VMHostService](VMHostService)
 - [VMHostSettings](VMHostSettings)
+- [VMHostSoftwareDevice](VMHostSoftwareDevice)
 - [VMHostSyslog](VMHostSyslog)
 - [VMHostTpsSettings](VMHostTpsSettings)
 - [VMHostVDSwitchMigration](VMHostVDSwitchMigration)
