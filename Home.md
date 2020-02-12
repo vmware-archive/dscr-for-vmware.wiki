@@ -28,6 +28,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostConfiguration](VMHostConfiguration)
 - [VMHostDCUIKeyboard](VMHostDCUIKeyboard)
 - [VMHostDnsSettings](VMHostDnsSettings)
+- [VMHostFirewallRuleset](VMHostFirewallRuleset)
 - [VMHostGraphics](VMHostGraphics)
 - [VMHostGraphicsDevice](VMHostGraphicsDevice)
 - [VMHostIPRoute](VMHostIPRoute)
