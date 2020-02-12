@@ -19,6 +19,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VDPortGroup](VDPortGroup)
 - [VDSwitch](VDSwitch)
 - [VDSwitchVMHost](VDSwitchVMHost)
+- [VMHostAcceptanceLevel](VMHostAcceptanceLevel)
 - [VMHostAccount](VMHostAccount)
 - [VMHostAdvancedSettings](VMHostAdvancedSettings)
 - [VMHostAgentVM](VMHostAgentVM)
