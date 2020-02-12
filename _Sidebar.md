@@ -25,6 +25,7 @@
 - [VMHostDnsSettings](VMHostDnsSettings)
 - [VMHostGraphics](VMHostGraphics)
 - [VMHostGraphicsDevice](VMHostGraphicsDevice)
+- [VMHostIPRoute](VMHostIPRoute)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostPciPassthrough](VMHostPciPassthrough)
 - [VMHostPermission](VMHostPermission)
