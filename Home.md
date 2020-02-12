@@ -62,6 +62,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostVssSecurity](VMHostVssSecurity)
 - [VMHostVssShaping](VMHostVssShaping)
 - [VMHostVssTeaming](VMHostVssTeaming)
+- [VMHostvSANNetworkConfiguration](VMHostvSANNetworkConfiguration)
 - [VmfsDatastore](VmfsDatastore)
 - [vCenterSettings](vCenterSettings)
 - [vCenterStatistics](vCenterStatistics)
