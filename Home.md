@@ -40,6 +40,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostRole](VMHostRole)
 - [VMHostSNMPAgent](VMHostSNMPAgent)
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
+- [VMHostScsiLunPath](VMHostScsiLunPath)
 - [VMHostService](VMHostService)
 - [VMHostSettings](VMHostSettings)
 - [VMHostSharedSwapSpace](VMHostSharedSwapSpace)
