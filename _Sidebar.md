@@ -35,6 +35,7 @@
 - [VMHostSatpClaimRule](VMHostSatpClaimRule)
 - [VMHostService](VMHostService)
 - [VMHostSettings](VMHostSettings)
+- [VMHostSharedSwapSpace](VMHostSharedSwapSpace)
 - [VMHostSoftwareDevice](VMHostSoftwareDevice)
 - [VMHostSyslog](VMHostSyslog)
 - [VMHostTpsSettings](VMHostTpsSettings)
