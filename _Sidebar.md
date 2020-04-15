@@ -5,6 +5,7 @@
 - [Cluster](Cluster)
 - [Datacenter](Datacenter)
 - [DatacenterFolder](DatacenterFolder)
+- [DatastoreCluster](DatastoreCluster)
 - [DrsCluster](DrsCluster)
 - [Folder](Folder)
 - [HACluster](HACluster)
