@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Tips & Tricks](Tips-&-Tricks)
 - [Cluster](Cluster)
+- [DRSRule](DRSRule)
 - [Datacenter](Datacenter)
 - [DatacenterFolder](DatacenterFolder)
 - [DatastoreCluster](DatastoreCluster)
