@@ -7,6 +7,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 ## Included resources
 
 - [Cluster](Cluster)
+- [DRSRule](DRSRule)
 - [Datacenter](Datacenter)
 - [DatacenterFolder](DatacenterFolder)
 - [DatastoreCluster](DatastoreCluster)
