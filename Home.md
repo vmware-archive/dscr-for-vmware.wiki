@@ -11,6 +11,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [Datacenter](Datacenter)
 - [DatacenterFolder](DatacenterFolder)
 - [DatastoreCluster](DatastoreCluster)
+- [DatastoreClusterAddDatastore](DatastoreClusterAddDatastore)
 - [DrsCluster](DrsCluster)
 - [Folder](Folder)
 - [HACluster](HACluster)
