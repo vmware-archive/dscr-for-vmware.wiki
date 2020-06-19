@@ -60,6 +60,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostVMKernelActiveDumpPartition](VMHostVMKernelActiveDumpPartition)
 - [VMHostVMKernelDumpFile](VMHostVMKernelDumpFile)
 - [VMHostVMKernelModule](VMHostVMKernelModule)
+- [VMHostVdsNic](VMHostVdsNic)
 - [VMHostVss](VMHostVss)
 - [VMHostVssBridge](VMHostVssBridge)
 - [VMHostVssMigration](VMHostVssMigration)
