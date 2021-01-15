@@ -38,6 +38,7 @@ Please leave comments, feature requests, and bug reports in the [issues section]
 - [VMHostIPRoute](VMHostIPRoute)
 - [VMHostIScsiHba](VMHostIScsiHba)
 - [VMHostIScsiHbaTarget](VMHostIScsiHbaTarget)
+- [VMHostIScsiHbaVMKernelNic](VMHostIScsiHbaVMKernelNic)
 - [VMHostNetworkCoreDump](VMHostNetworkCoreDump)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostPciPassthrough](VMHostPciPassthrough)
