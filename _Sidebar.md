@@ -34,6 +34,7 @@
 - [VMHostIPRoute](VMHostIPRoute)
 - [VMHostIScsiHba](VMHostIScsiHba)
 - [VMHostIScsiHbaTarget](VMHostIScsiHbaTarget)
+- [VMHostIScsiHbaVMKernelNic](VMHostIScsiHbaVMKernelNic)
 - [VMHostNetworkCoreDump](VMHostNetworkCoreDump)
 - [VMHostNtpSettings](VMHostNtpSettings)
 - [VMHostPciPassthrough](VMHostPciPassthrough)
