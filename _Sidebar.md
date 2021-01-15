@@ -49,6 +49,7 @@
 - [VMHostSettings](VMHostSettings)
 - [VMHostSharedSwapSpace](VMHostSharedSwapSpace)
 - [VMHostSoftwareDevice](VMHostSoftwareDevice)
+- [VMHostStorage](VMHostStorage)
 - [VMHostSyslog](VMHostSyslog)
 - [VMHostTpsSettings](VMHostTpsSettings)
 - [VMHostVDSwitchMigration](VMHostVDSwitchMigration)
