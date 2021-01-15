@@ -75,3 +75,6 @@
 - [vCenterSettings](vCenterSettings)
 - [vCenterStatistics](vCenterStatistics)
 - [vCenterVMHost](vCenterVMHost)
+
+# VMware.PSDesiredStateConfiguration Module
+- [vSphere-Nodes](vSphere-Nodes)
